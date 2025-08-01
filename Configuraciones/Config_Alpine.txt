@@ -1,0 +1,45 @@
+# =============================
+# CONFIGURACIÓN DE ALPINE EN GNS3
+# =============================
+
+# 1. Ver configuración de red actual
+ip addr
+ip route
+
+# 2. Configurar IP manual si es necesario
+ifconfig eth0 10.0.0.10 netmask 255.255.255.0 up
+ip route add default via 10.0.0.5
+
+# 3. Configurar DNS
+echo "nameserver 8.8.8.8" > /etc/resolv.conf
+
+# 4. Probar conectividad
+ping -c 3 10.0.0.5          # Router
+ping -c 3 8.8.8.8           # Internet por IP
+ping -c 3 google.com        # Internet por nombre
+
+# 5. Editar repositorios de Alpine
+
+
+vi /etc/apk/repositories
+
+# Contenido recomendado:
+https://dl-cdn.alpinelinux.org/alpine/v3.22/main/
+https://dl-cdn.alpinelinux.org/alpine/v3.22/community/
+# 6. Actualizar índices e instalar paquetes
+apk update
+apk add python3 py3-pip
+
+# 7. Hacer persistentes los cambios (modo diskless)
+lbu commit -d
+
+# 8. Guardar caché de paquetes en disco
+setup-apkcache /media/sda/cache
+lbu commit -d
+
+
+
+curl -v -s http://dl-3.alpinelinux.org/alpine/latest-stable/community
+# =============================
+# FIN DEL SCRIPT
+# =============================
