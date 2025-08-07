@@ -1,0 +1,23 @@
+Generado el 2025-08-07 01:31:43
+
+===== INTERFACES CON IPv6 =====
+Interfaz: GigabitEthernet1
+  Estado operativo: down
+  Estado administrativo: down
+  MAC: 0c:ad:c6:e9:00:00
+  --------------------
+Interfaz: GigabitEthernet2
+  Estado operativo: up
+  Estado administrativo: up
+  MAC: 0c:ad:c6:e9:00:01
+  --------------------
+Interfaz: GigabitEthernet3
+  Estado operativo: up
+  Estado administrativo: up
+  MAC: 0c:ad:c6:e9:00:02
+  --------------------
+Interfaz: GigabitEthernet4
+  Estado operativo: down
+  Estado administrativo: down
+  MAC: 0c:ad:c6:e9:00:03
+  --------------------

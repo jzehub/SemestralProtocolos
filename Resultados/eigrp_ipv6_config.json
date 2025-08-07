@@ -1,0 +1,28 @@
+{
+  "Cisco-IOS-XE-eigrp:router-eigrp": {
+    "eigrp": {
+      "named-mode": [
+        {
+          "name": "ZONA1",
+          "address-family": {
+            "ipv6": {
+              "af-ipv6": [
+                {
+                  "unicast": "unicast",
+                  "autonomous-system": 100,
+                  "topology": {
+                    "topo-base": [
+                      {
+                        "topology-base": "base"
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  }
+}

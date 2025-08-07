@@ -1,0 +1,52 @@
+Generado el 2025-08-07 01:31:43
+
+===== TABLA DE RUTAS EIGRP IPv6 =====
+=== INSTANCIA EIGRP IPv6 #1 ===
+VRF: 
+Sistema Autonomo: 100
+Router-ID: 3232266754
+Nombre: ZONA1
+Vecinos IPv6: 0
+
+--- TOPOLOGIAS ---
+Topologia 0:
+  Red IPv6: 2001:db8:12::/64
+    Distancia Factible: 1310720
+    Distancia Reportada: 1310720
+    Sucesores: 1
+    Estado: Pasiva
+    Ruta 1:
+      Next-hop: ::
+      Interfaz: GigabitEthernet2
+      Metrica: 1310720
+      En tabla RIB: No
+    Ruta 2:
+      Next-hop: fe80::e12:d0ff:fe4f:1
+      Interfaz: GigabitEthernet2
+      Metrica: 1966080
+      En tabla RIB: No
+    ----------
+  Red IPv6: 2001:db8:2::/64
+    Distancia Factible: 1966080
+    Distancia Reportada: 1966080
+    Sucesores: 1
+    Estado: Pasiva
+    Ruta 1:
+      Next-hop: fe80::e12:d0ff:fe4f:1
+      Interfaz: GigabitEthernet2
+      Metrica: 1966080
+      En tabla RIB: Si
+    ----------
+  Red IPv6: 2001:db8:1::/64
+    Distancia Factible: 1966080
+    Distancia Reportada: 1966080
+    Sucesores: 1
+    Estado: Pasiva
+    Ruta 1:
+      Next-hop: fe80::e12:d0ff:fe4f:1
+      Interfaz: GigabitEthernet2
+      Metrica: 1966080
+      En tabla RIB: Si
+    ----------
+==========================================
+

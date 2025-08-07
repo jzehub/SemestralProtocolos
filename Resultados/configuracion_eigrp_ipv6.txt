@@ -1,0 +1,10 @@
+Generado el 2025-08-07 01:31:43
+
+===== CONFIGURACION EIGRP =====
+
+--- EIGRP NAMED-MODE ---
+Nombre de instancia: ZONA1
+  Protocolo: IPv6 unicast
+  Sistema Autónomo: 100
+  Topologia: base
+
